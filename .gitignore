@@ -1,0 +1,9 @@
+# Dépôt public réduit au paquet chiffré, comme OPJ-APJ_Cyber et Ateliers_RESUC.
+*
+!.gitignore
+!README.md
+!LICENSE.md
+!ndap-sukulu/
+!ndap-sukulu/**
+!verification/
+!verification/**
