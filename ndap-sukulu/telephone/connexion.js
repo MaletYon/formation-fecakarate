@@ -76,7 +76,7 @@
       location.hash = "#/accueil"; location.reload();
     };
     var s = document.createElement("script");
-    s.src = C.mode === "evaluation" ? "eval.js?v=202612042009" : "app.js?v=202612042009";   // évaluation sans corrigé, ou révision
+    s.src = C.mode === "evaluation" ? "eval.js?v=202612042030" : "app.js?v=202612042030";   // évaluation sans corrigé, ou révision
     document.body.appendChild(s);
   }
 
